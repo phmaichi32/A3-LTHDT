@@ -3,7 +3,7 @@
 - **Trường:** ĐHSP Hà Nội 2 – Viện Công nghệ Thông tin
 - **Nhóm:** 2
 - **Chủ đề 18:** Ví điện tử và giao dịch (mô phỏng)
-- **Kho GitHub:** https://github.com/needsleepi/A3
+- **Kho GitHub:** https://github.com/phmaichi32/A3-LTHDT
 
 ## 1. Giới thiệu
 
