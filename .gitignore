@@ -1,0 +1,40 @@
+# Thư mục và tệp biên dịch C++
+*.exe
+*.out
+*.app
+*.o
+*.obj
+*.dll
+*.so
+*.dylib
+build/
+bin/
+obj/
+
+# Dev-C++ / Code::Blocks / Visual Studio / VS Code
+*.layout
+*.depend
+*.dev
+*.cbp
+*.vcxproj.user
+*.suo
+*.user
+.vs/
+.vscode/
+.idea/
+
+# Tệp tạm của hệ điều hành và Word
+Thumbs.db
+desktop.ini
+.DS_Store
+~$*.docx
+~$*.pdf
+*.tmp
+*.log
+
+# Bỏ qua tài liệu, hướng dẫn, nhật ký AI và báo cáo (chỉ giữ mã nguồn & README trên repo)
+huongdan/
+tailieu/
+AI_LOG.md
+*.docx
+*.pdf
