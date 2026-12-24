@@ -110,5 +110,3 @@ Sau đó chạy chương trình:
 | Đỗ Hoàng Việt | Chương 2. Phân tích và thiết kế |
 | Phạm Mai Chi | Chương 3. Cài đặt; Chương 5. Làm việc nhóm, GitHub, AI; Chương 6. Kết luận |
 | Hoàng Quỳnh Thư | Chương 4. Kiểm thử và kết quả |
-
-> Lưu ý: Mã số sinh viên, số lượng commit và tỷ lệ % đóng góp sẽ được nhóm điền khớp với GitHub `Insights → Contributors` khi hoàn thiện báo cáo Word.
