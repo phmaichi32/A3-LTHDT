@@ -13,7 +13,6 @@ Chương trình console C++17 mô phỏng hệ thống ví điện tử gồm 3 
 - **Không dùng số thẻ thật:** nạp từ thẻ chỉ chấp nhận định dạng giả lập `TEST-XXXX` (4 chữ số cuối).
 - **Đối chiếu tổng số dư:** so sánh tổng dự kiến (`Tổng nạp - Tổng rút`) với tổng số dư thực tế của tất cả ví để phát hiện sai lệch.
 
-> **Mới bắt đầu đọc repo?** Hãy mở thư mục [`huongdan/`](huongdan/) và đọc theo thứ tự từ `01_TongQuanDuAn.md` đến `05_KiemThuVaLoiThuongGap.md`.
 
 ## 2. Cấu trúc thư mục
 
